@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.bak
+*.part.mp4
+.venv/
+ffmpeg.exe
+ffprobe.exe
+.pptx_fast*
